@@ -42,18 +42,6 @@
 
 ---
 
-## 🏙️ SURYA SKYLINE — MY DEVELOPER UNIVERSE
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/suryakarthika2912/suryakarthika2912/main/assets/surya-skyline.svg" alt="SURYA SKYLINE futuristic skyscraper city banner" width="100%"/>
-
-**AI & ML · SOFTWARE DEVELOPMENT · BUILDING THE FUTURE**
-
-</div>
-
----
- 
 ## 🚀 Featured Projects
 
 ### 🌾 AgriGenix
