@@ -1,36 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="760" viewBox="0 0 1800 760">
 <defs>
- <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050914"/><stop offset=".55" stop-color="#101d32"/><stop offset="1" stop-color="#080c15"/></linearGradient>
- <linearGradient id="tower" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#293d53"/><stop offset=".45" stop-color="#122236"/><stop offset="1" stop-color="#080e19"/></linearGradient>
- <linearGradient id="gold"><stop stop-color="#8b642d"/><stop offset=".5" stop-color="#f4d38c"/><stop offset="1" stop-color="#9d7337"/></linearGradient>
- <pattern id="lit" width="20" height="24" patternUnits="userSpaceOnUse"><rect x="4" y="5" width="5" height="9" fill="#eac77f" opacity=".8"/><rect x="12" y="5" width="4" height="9" fill="#a7b9cc" opacity=".3"/></pattern>
- <radialGradient id="halo"><stop stop-color="#d1a45d" stop-opacity=".2"/><stop offset="1" stop-color="#d1a45d" stop-opacity="0"/></radialGradient>
+ <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#020713"/><stop offset=".48" stop-color="#081a36"/><stop offset="1" stop-color="#030812"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#8e5b18"/><stop offset=".48" stop-color="#ffd879"/><stop offset="1" stop-color="#b87922"/></linearGradient>
+ <linearGradient id="silver" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#aabbd1"/><stop offset="1" stop-color="#61748d"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#24466b"/><stop offset=".5" stop-color="#0b1b32"/><stop offset="1" stop-color="#030914"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#122b48"/><stop offset="1" stop-color="#02060d"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#fff"/><stop offset=".72" stop-color="#b9d8ff"/><stop offset="1" stop-color="#6c8fb8"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="13"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
+ <pattern id="windows" width="32" height="42" patternUnits="userSpaceOnUse"><rect x="8" y="8" width="8" height="19" rx="1" fill="#f7c96d"/><rect x="21" y="8" width="5" height="19" fill="#66bfff" opacity=".55"/></pattern>
 </defs>
-<rect width="1200" height="420" fill="url(#sky)"/>
-<circle cx="870" cy="160" r="330" fill="url(#halo)"/>
-<g fill="#d9c18d" opacity=".7"><circle cx="760" cy="58" r="1.5"/><circle cx="1090" cy="80" r="1.4"/><circle cx="920" cy="35" r="1"/><circle cx="680" cy="130" r="1.2"/><circle cx="1150" cy="180" r="1.1"/></g>
-<!-- distant towers -->
-<g fill="#111e2e" stroke="#52657a" stroke-opacity=".35">
-<path d="M0 360V240h65v120M72 360V190h54v170M132 360V265h60v95M198 360V215h68v145M274 360V250h50v110M335 360V170h58v190M405 360V225h75v135M490 360V195h60v165M560 360V245h70v115M642 360V185h58v175M712 360V230h66v130M790 360V165h70v195M870 360V235h58v125M938 360V190h66v170M1012 360V220h65v140M1084 360V170h60v190M1150 360V245h50v115"/>
+<rect width="1800" height="760" fill="url(#sky)"/>
+<circle cx="1570" cy="150" r="91" fill="url(#moon)" opacity=".95"/>
+<circle cx="1570" cy="150" r="112" fill="#8ebcff" opacity=".16" filter="url(#glow)"/>
+<g fill="#d7e9ff" opacity=".8"><circle cx="830" cy="72" r="2"/><circle cx="970" cy="45" r="2"/><circle cx="1110" cy="110" r="1.5"/><circle cx="1400" cy="55" r="2"/><circle cx="1720" cy="90" r="1.5"/><circle cx="690" cy="160" r="1.4"/><circle cx="1260" cy="38" r="1.5"/></g>
+<path d="M0 205L85 120h80M920 140l155-110M0 580Q420 530 820 575T1800 560" fill="none" stroke="#4e8dc6" stroke-opacity=".35" stroke-width="2"/>
+<path d="M1010 180l100-90" stroke="#83c8ff" stroke-width="3" opacity=".7"/>
+<path d="M1010 180l-28 25 42-9" fill="#9bd8ff" opacity=".7"/>
+<!-- distant cloud banks -->
+<g fill="#152d4b" opacity=".72"><path d="M0 400q65-100 150-25 50-110 150-20 80-80 170 35v90H0z"/><path d="M1300 360q65-90 140-20 70-130 170-15 65-65 190 35v90h-500z"/></g>
+<!-- skyline silhouette -->
+<g fill="#071528" stroke="#365575" stroke-opacity=".5" stroke-width="2">
+<path d="M0 585V420h78v165M85 585V355h70v230M162 585V450h72v135M245 585V380h85v205M345 585V310h66v275M425 585V430h78v155M515 585V355h65v230M595 585V410h90v175M700 585V300h74v285M790 585V390h88v195M895 585V350h70v235M985 585V280h90v305M1090 585V380h80v205M1185 585V330h85v255M1285 585V405h65v180M1365 585V315h85v270M1460 585V385h72v200M1545 585V340h78v245M1635 585V420h75v165M1720 585V375h80v210"/>
 </g>
 <!-- landmark towers -->
-<g stroke="#71849a" stroke-width="1.5" stroke-opacity=".8">
-<path fill="url(#tower)" d="M92 360V175l38-55 38 55v185z"/><path fill="url(#lit)" d="M102 350V178l28-42 28 42v172z"/>
-<path fill="url(#tower)" d="M290 360V125l42-63 42 63v235z"/><path fill="url(#lit)" d="M301 350V129l31-48 31 48v221z"/>
-<path fill="url(#tower)" d="M505 360V190l38-55 38 55v170z"/><path fill="url(#lit)" d="M515 350V193l28-41 28 41v157z"/>
-<path fill="url(#tower)" d="M735 360V105l48-72 48 72v255z"/><path fill="url(#lit)" d="M747 350V109l36-55 36 55v241z"/>
-<path fill="url(#tower)" d="M955 360V165l42-62 42 62v195z"/><path fill="url(#lit)" d="M966 350V169l31-47 31 47v181z"/>
+<g stroke="#6485a8" stroke-width="3">
+<path fill="url(#glass)" d="M120 585V310l48-78 48 78v275z"/><path fill="url(#windows)" d="M134 570V314l34-54 34 54v256z"/>
+<path fill="url(#glass)" d="M330 585V230l58-91 58 91v355z"/><path fill="url(#windows)" d="M346 570V235l42-66 42 66v335z"/>
+<path fill="url(#glass)" d="M610 585V345l45-68 45 68v240z"/><path fill="url(#windows)" d="M623 570V349l32-49 32 49v221z"/>
+<path fill="url(#glass)" d="M940 585V195l68-112 68 112v390z"/><path fill="url(#windows)" d="M958 570V200l50-82 50 82v370z"/>
+<path fill="url(#glass)" d="M1210 585V300l55-88 55 88v285z"/><path fill="url(#windows)" d="M1225 570V305l40-65 40 65v265z"/>
+<path fill="url(#glass)" d="M1470 585V275l54-85 54 85v310z"/><path fill="url(#windows)" d="M1485 570V280l39-62 39 62v290z"/>
 </g>
-<g stroke="url(#gold)" stroke-width="2" fill="none"><path d="M332 62V28M783 33V8M997 103V72"/><path d="M319 28h26M770 8h26M984 72h26"/></g>
-<path d="M0 360H1200" stroke="#d7b46e" stroke-opacity=".7"/>
-<rect y="361" width="1200" height="59" fill="#05080e" opacity=".92"/>
+<!-- glowing tower crowns -->
+<g stroke="url(#gold)" stroke-width="5"><path d="M1008 83V24M388 139V80M1524 190V145"/></g>
+<g fill="#ffdb8a"><circle cx="1008" cy="22" r="7"/><circle cx="388" cy="78" r="5"/><circle cx="1524" cy="143" r="5"/></g>
+<!-- elevated skyway and flying car -->
+<path d="M730 500Q1100 415 1450 485" fill="none" stroke="#d89d3e" stroke-width="13" opacity=".35" filter="url(#soft)"/>
+<path d="M730 500Q1100 415 1450 485" fill="none" stroke="url(#gold)" stroke-width="5"/>
+<g transform="translate(790 205)"><path d="M0 32q48-35 120-12l34 18-22 15H28z" fill="#07101d" stroke="#e7b65e" stroke-width="3"/><path d="M45 27q35-27 70-8l18 16H50z" fill="#8dc9f8" opacity=".7"/><path d="M0 40l-60 25M155 48l80 32" stroke="#f4bf58" stroke-width="5" opacity=".6"/><ellipse cx="65" cy="48" rx="90" ry="10" fill="#e9a83c" opacity=".35" filter="url(#glow)"/></g>
+<!-- city lights and waterfront -->
+<path d="M0 585H1800V760H0z" fill="url(#water)"/>
+<path d="M0 585H1800" stroke="#f4c46c" stroke-width="4" opacity=".8"/>
+<g stroke="#d8a64e" opacity=".55"><path d="M180 600l-18 95M390 600l12 80M670 600l-8 120M1008 600l-8 110M1260 600l20 95M1510 600l-15 90"/></g>
+<g fill="#f4bb58" opacity=".6" filter="url(#soft)"><ellipse cx="1000" cy="610" rx="320" ry="15"/><ellipse cx="420" cy="610" rx="190" ry="12"/></g>
+<!-- seated girl, seen from behind -->
+<g transform="translate(1450 300)">
+ <path d="M95 120q-8-76 48-105 54-29 87 22 18 28 2 67l-18 44-96 8z" fill="#090d16" stroke="#1b3450" stroke-width="4"/>
+ <path d="M116 48q-20-20-14-48 8-33 43-37 40-4 58 31 8 18-2 42-13 32-44 36-25 3-41-24z" fill="#080c14"/>
+ <path d="M105 29q-45 12-55 66l-25 117q-7 38 31 47l172 0q46-5 36-53l-29-116q-17-60-70-62z" fill="#080d17" stroke="#263d58" stroke-width="5"/>
+ <path d="M112 45q-15 80 14 130M213 46q18 66 1 128" fill="none" stroke="#324a66" stroke-width="5"/>
+ <path d="M82 250q-28 50-13 80h212q-7-39-35-80" fill="#070b13" stroke="#263d58" stroke-width="5"/>
+ <path d="M148 120l42 0" stroke="#f5c45f" stroke-width="5" opacity=".5"/>
+ <text x="163" y="185" text-anchor="middle" fill="#ffc64f" font-family="Arial,sans-serif" font-size="42" font-weight="bold">&lt;/&gt;</text>
+ <path d="M95 22q-42 25-43 83-2 58 34 70-16-46 6-78" fill="#070b13" stroke="#263d58" stroke-width="4"/>
+ <path d="M62 300q-75 10-112 55h330q-25-50-90-55" fill="#060a12" stroke="#1f334b" stroke-width="5"/>
+</g>
+<!-- title and typography -->
+<rect x="0" y="0" width="1800" height="760" fill="none" stroke="#172b43" stroke-width="3"/>
 <g font-family="Arial,Helvetica,sans-serif">
- <text x="64" y="74" fill="#d8b978" font-size="15" letter-spacing="5">THE PERSONAL DEVELOPER CITY</text>
- <text x="62" y="168" fill="#f4f3ef" font-size="76" font-weight="700" letter-spacing="3">SURYA</text>
- <text x="64" y="242" fill="#e6bd70" font-size="72" font-weight="700" letter-spacing="3">SKYLINE</text>
- <path d="M65 260H430" stroke="#d8b978" stroke-width="2"/>
- <text x="66" y="294" fill="#eef1f5" font-size="19" letter-spacing="1">AI &amp; MACHINE LEARNING STUDENT</text>
- <text x="66" y="326" fill="#aebdcd" font-size="14" letter-spacing="1">LEARN  /  BUILD  /  EVOLVE</text>
- <text x="64" y="397" fill="#e4e9ef" font-size="13" letter-spacing="2">PYTHON  ·  DSA  ·  AI / ML  ·  SOFTWARE DEVELOPMENT</text>
- <text x="1136" y="397" fill="#d8b978" font-size="12" text-anchor="end" letter-spacing="2">EST. 2026</text>
-</g></svg>
+ <text x="100" y="120" fill="#f2c45e" font-size="31" letter-spacing="9">THE PERSONAL DEVELOPER CITY</text>
+ <path d="M100 145H710" stroke="url(#gold)" stroke-width="3"/>
+ <text x="105" y="285" fill="url(#silver)" font-size="128" font-weight="700" letter-spacing="7">SURYA</text>
+ <text x="105" y="400" fill="url(#gold)" font-size="118" font-weight="700" letter-spacing="4">SKYLINE</text>
+ <path d="M105 415H785" stroke="url(#gold)" stroke-width="4"/>
+ <text x="108" y="478" fill="#f0f4fb" font-size="36" letter-spacing="3">AI &amp; MACHINE LEARNING STUDENT</text>
+ <text x="110" y="540" fill="#f3c45e" font-size="30" letter-spacing="9">LEARN  •  BUILD  •  EVOLVE</text>
+ <rect y="700" width="1800" height="60" fill="#02060c" opacity=".95"/>
+ <path d="M0 700H1800" stroke="url(#gold)" stroke-width="3"/>
+ <text x="70" y="740" fill="#e5eaf2" font-size="24" letter-spacing="5">PYTHON  |  DSA  |  AI / ML  |  SOFTWARE DEVELOPMENT</text>
+ <text x="1730" y="740" fill="#f3c45e" font-size="24" text-anchor="end" letter-spacing="4">EST. 2026</text>
+</g>
+</svg>
