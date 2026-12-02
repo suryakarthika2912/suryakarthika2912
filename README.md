@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/suryakarthika2912/suryakarthika2912/main/assets/skyline-profile-header.svg" alt="SURYA SKYLINE — futuristic skyscraper city" width="100%"/>
 
-### AI & MACHINE LEARNING STUDENT · ASPIRING SOFTWARE ENGINEER
+### AI & MACHINE LEARNING  · ASPIRING SOFTWARE ENGINEER
 
 *Learning with curiosity. Building with purpose. Growing one project at a time.*
 
