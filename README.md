@@ -1,124 +1,154 @@
 <div align="center">
 
-# 🌌 SURYA // LEARN • BUILD • IMPACT 🚀
+<img src="https://raw.githubusercontent.com/suryakarthika2912/suryakarthika2912/main/assets/skyline-profile-header.svg" alt="SURYA SKYLINE — futuristic skyscraper city" width="100%"/>
 
-### 👋 Hi, I'm Surya
+### AI & MACHINE LEARNING STUDENT · ASPIRING SOFTWARE ENGINEER
 
-**AI & ML Student** · **Aspiring Software Developer** · **Data & Technology Enthusiast**
+*Learning with curiosity. Building with purpose. Growing one project at a time.*
 
-*Learning continuously. Building intentionally. Creating impact.*
-
-[💻 GitHub](https://github.com/suryakarthika2912) · [🌐 Portfolio](https://github.com/suryakarthika2912/portfolio_proj) · [💼 LinkedIn](https://www.linkedin.com/in/surya-karthika-487b81377/)
+[![GitHub](https://img.shields.io/badge/GitHub-suryakarthika2912-111827?style=for-the-badge&logo=github)](https://github.com/suryakarthika2912)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/surya-karthika-487b81377/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/suryakarthika/)
 
 </div>
 
 ---
 
-## 🧠 About Me
+## 🏙️ Welcome to my developer skyline
 
-- 🎓 Studying **Artificial Intelligence & Machine Learning**
-- 💻 Building my foundation in **Python, DSA and software development**
-- 🤖 Exploring **AI, Machine Learning and Data Science**
-- 🛠️ Practicing through coding problems and hands-on projects
-- 🌱 Interested in using technology to solve meaningful real-world problems
+Hi, I'm **Surya**, a B.Tech student in **Artificial Intelligence & Machine Learning** at **KGiSL Institute of Technology**.
 
-> **My goal:** turn what I learn into things I can actually build, explain and improve.
+I enjoy exploring how software, data and AI can solve practical problems. I'm strengthening my fundamentals through coursework, coding practice and hands-on projects, with the goal of becoming a capable software engineer.
 
----
+> *Think clearly. Build consistently. Make technology useful.*
 
-## ⚡ Tech Stack
+## 🌃 About me
 
-### 💻 Programming & CS
-`Python` `Java` `Data Structures & Algorithms` `OOP` `DBMS`
+| | |
+|---|---|
+| 🎓 **Education** | B.Tech — Artificial Intelligence & Machine Learning |
+| 🏫 **Institute** | KGiSL Institute of Technology |
+| 💡 **Interests** | AI, Machine Learning, Data Science and Software Development |
+| 🧩 **Problem solving** | Python, Data Structures & Algorithms, LeetCode |
+| 🎯 **Current focus** | Building practical projects and improving placement-ready skills |
 
-### 🤖 AI & Data
-`Machine Learning` `Data Science` `Statistics` `Artificial Intelligence`
-
-### 🛠️ Tools & Development
-`Git` `GitHub` `VS Code` `Google Colab` `HTML` `CSS` `JavaScript`
-
-### 🚀 Exploring
-`Cloud & DevOps` `AI Tools` `Automation` `Applied ML`
-
----
-
-## 🚀 Featured Projects
-
-### 🌾 AgriGenix
-A technology-focused agriculture platform concept designed to help farmers collaborate, share resources and address local farming challenges.
-
-### 🏠 House Price Prediction
-A beginner-friendly machine learning project exploring **regression and prediction** using housing data.
-
-### 🧩 LeetCode Practice
-Regular problem-solving practice focused on improving **DSA, logic and Python skills**.
-
-### 🐍 Python Placement Training
-A growing collection of Python programs created while preparing for placement coding rounds.
-
----
-
-## 📈 My Coding Journey
-
-```text
-Learn → Practice → Build → Make mistakes → Debug → Understand → Repeat 🔁
-```
-
-I'm focusing on becoming stronger at the fundamentals rather than only collecting tools.
-
----
-
-## 📚 Currently Learning
-
-- 🐍 Python problem solving
-- 🧩 Data Structures & Algorithms
-- 🤖 Machine Learning fundamentals
-- 📊 Data Science & Statistics
-- ☁️ Cloud & DevOps fundamentals
-- 🌐 Software development and Git/GitHub workflows
-
----
-
-## 🌍 Technology With Purpose
-
-### 🌾 AgriGenix Innovation Futures
-
-I’m especially interested in projects where technology can connect **AI + data + real-world needs**.
-
-AgriGenix is one example of this mindset: exploring how a digital platform could help farmers discover underused resources, exchange information and work together more effectively.
-
-**Technology is most exciting to me when it solves a problem beyond the screen.** 💡
-
----
-
-## 🎯 Goals
-
-- [ ] Strengthen DSA and problem-solving
-- [ ] Build more practical AI/ML projects
-- [ ] Become confident in software development
-- [ ] Learn by building instead of only watching tutorials
-- [ ] Create projects that have real-world value
-- [ ] Keep improving one step at a time 🚀
-
----
-
-## 💭 Learning Philosophy
-
-> **Don't just learn a technology. Understand it. Use it. Build with it.**
-
-Every bug is a lesson. Every project is practice. Every small improvement compounds.
-
----
-
-## 🔗 Let's Connect
+## 🧰 The technology district
 
 <div align="center">
 
-**Thanks for visiting my profile! 👋**
+**Programming & Core CS**
 
-⭐ Explore my repositories · 💡 Follow my learning journey · 🚀 Let's build something meaningful
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![DSA](https://img.shields.io/badge/DSA-334155?style=flat-square)
+![OOP](https://img.shields.io/badge/OOP-334155?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**AI & Data**
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-8A6BC1?style=flat-square)
+![Data Science](https://img.shields.io/badge/Data_Science-246B70?style=flat-square)
+![Statistics](https://img.shields.io/badge/Statistics-246B70?style=flat-square)
+
+**Development Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+</div>
+
+## 🏗️ Featured builds
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 University Admission Chatbot
+
+A Flask and PostgreSQL project focused on helping prospective students explore university admission information.
+
+**Stack:** Python · Flask · PostgreSQL
+
+[View repository](https://github.com/suryakarthika2912/university-admission-chatbot)
+
+</td>
+<td width="50%" valign="top">
+
+### 📚 Smart Study Buddy
+
+A study-planning project built around Python and SQLite to organize subjects, tasks and study sessions.
+
+**Stack:** Python · SQLite
+
+[View repository](https://github.com/suryakarthika2912/smart-study-buddy)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ✨ GlowSync AI
+
+A collaborative project exploring AI-powered application development.
+
+**Stack:** Python · Flask
+
+[View repository](https://github.com/suryakarthika2912/GlowSync-AI)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌾 AgriGenix
+
+An agriculture-focused project concept exploring resource sharing, farmer collaboration and practical technology solutions.
+
+[Explore my repositories](https://github.com/suryakarthika2912?tab=repositories)
+
+</td>
+</tr>
+</table>
+
+## 🌱 Currently growing
+
+- Strengthening Python and problem-solving skills
+- Practising Data Structures & Algorithms
+- Learning Machine Learning and Data Science fundamentals
+- Building web applications and working with databases
+- Exploring Cloud and DevOps concepts
+- Improving communication and technical explanation skills
+
+## 📈 My development loop
+
+<div align="center">
+
+`LEARN`　→　`DESIGN`　→　`BUILD`　→　`TEST`　→　`DEBUG`　→　`IMPROVE`
+
+*Every project is a new building block. Every challenge adds another floor.*
+
+</div>
+
+## 🎯 The next milestones
+
+- [ ] Build and deploy practical AI/ML applications
+- [ ] Improve DSA consistency and problem-solving speed
+- [ ] Strengthen backend and database development
+- [ ] Gain experience through internships and collaborative projects
+- [ ] Create technology that addresses real-world needs
+
+## 🤝 Connect with me
+
+<div align="center">
+
+I'm always happy to connect with people who enjoy learning, building and sharing ideas.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/suryakarthika2912)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/surya-karthika-487b81377/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/suryakarthika/)
+
+**Thanks for visiting my profile!**
 
 </div>
