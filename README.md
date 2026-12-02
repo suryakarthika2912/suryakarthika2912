@@ -42,6 +42,21 @@
 
 ---
 
+## 🏙️ My 3D Developer Portfolio — SURYA SKYLINE
+
+A futuristic, cinematic 3D city portfolio inspired by midnight-blue skies, glass skyscrapers, metallic silver, and golden lights. Each tower represents a part of my journey in AI & ML, software development, and projects.
+
+<details>
+<summary><b>🌃 Explore SURYA SKYLINE</b></summary>
+
+**[Open the SURYA SKYLINE project on GitHub →](https://github.com/suryakarthika2912/portfolio_proj/tree/surya-skyline)**
+
+The interactive portfolio is currently under development. Follow the project for updates.
+
+</details>
+
+---
+
 ## 🚀 Featured Projects
 
 ### 🌾 AgriGenix
