@@ -16,7 +16,7 @@
 
 ## 🏙️ Welcome to my developer skyline
 
-Hi, I'm **Surya**, a B.Tech student in **Artificial Intelligence & Machine Learning** at **KGiSL Institute of Technology**.
+Hi, I'm **Surya**, a B.E student in **Artificial Intelligence & Machine Learning** at **KGiSL Institute of Technology**.
 
 I enjoy exploring how software, data and AI can solve practical problems. I'm strengthening my fundamentals through coursework, coding practice and hands-on projects, with the goal of becoming a capable software engineer.
 
