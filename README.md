@@ -26,7 +26,7 @@ I enjoy exploring how software, data and AI can solve practical problems. I'm st
 
 | | |
 |---|---|
-| 🎓 **Education** | B.Tech — Artificial Intelligence & Machine Learning |
+| 🎓 **Education** | B.E — Artificial Intelligence & Machine Learning |
 | 🏫 **Institute** | KGiSL Institute of Technology |
 | 💡 **Interests** | AI, Machine Learning, Data Science and Software Development |
 | 🧩 **Problem solving** | Python, Data Structures & Algorithms, LeetCode |
