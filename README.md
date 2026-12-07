@@ -120,15 +120,6 @@ An agriculture-focused project concept exploring resource sharing, farmer collab
 </tr>
 </table>
 
-## 📊 GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=suryakarthika2912&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub profile statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryakarthika2912&layout=compact&hide_border=true&theme=tokyonight" alt="Most used programming languages"/>
-
-</div>
-
 ## 🌱 Currently growing
 
 - Strengthening Python, Java and problem-solving fundamentals
